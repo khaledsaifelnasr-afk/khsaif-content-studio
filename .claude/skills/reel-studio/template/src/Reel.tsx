@@ -233,7 +233,7 @@ const Media = ({
   );
 };
 
-// The ring and four ticks of the SEN mark, drawn large and quiet behind card text.
+// The v2 SEN mark motif (ring open at 12 and 6, paired bars), drawn large and quiet behind card text.
 const BrandRing = () => {
   const frame = useCurrentFrame();
   return (
@@ -246,11 +246,11 @@ const BrandRing = () => {
         width: 900,
         height: 900,
         opacity: 0.5,
-        rotate: interpolate(frame, [0, 300], ['0deg', '12deg']),
+        rotate: interpolate(frame, [0, 300], ['0deg', '6deg']),
       }}
     >
-      <circle cx="100" cy="100" r="88" fill="none" stroke={STEEL} strokeWidth="1.5" />
-      <path d="M100 4V20M100 180V196M4 100H20M180 100H196" stroke={STEEL} strokeWidth="1.5" />
+      <path d="M106 12.2A88 88 0 0 1 106 187.8M94 187.8A88 88 0 0 1 94 12.2" fill="none" stroke={STEEL} strokeWidth="1.5" />
+      <path d="M97.5 4V30M102.5 4V30M97.5 170V196M102.5 170V196" stroke={STEEL} strokeWidth="1.5" />
     </svg>
   );
 };
