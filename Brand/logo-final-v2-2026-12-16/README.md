@@ -1,0 +1,35 @@
+# SEN final mark v2: direction 8 (proposed 16 Dec 2026)
+
+One idea at every size: **time is money**. A bold white S carries two short Sand Gold bars like a currency sign; the bars pass through the openings at 12 and 6 o'clock of a cyan clock ring and close it. It keeps the colours and the clock ring of the existing SEN mark (continuity), and replaces the three tiles and the hand with one shape.
+
+Supersedes the proposal in `../logo-final-2026-12-16/`. Earlier rounds: `../logo-concepts-*`.
+
+## Why this one (Neuro Marketer review)
+- 13 Focusing Effect and 46 Von Restorff: one shape, one loud element (the gold bars). The old mark had about five competing parts.
+- 37 Metaphor Effect: clock plus currency is the problem the service solves (deadlines and penalties), in one picture.
+- 11 Mere-Exposure: same Midnight, cyan and gold, same clock ring, so followers read it as an evolution.
+- 70 Authority: the ring reads as a seal; the heavy S reads as stable.
+- 62 Representativeness: short bars that stop at the letter and an open ring keep it away from crypto coins (full "$" through the letter, filled gold coin) and from a crosshair (single bar).
+- 23 Cognitive Ease and E8: simple symmetric shape, holds at 16 px with the small cut.
+
+## Files
+| File | Use |
+|---|---|
+| `sen-mark-{dark,light,mono,monoRev}.svg/.png` | The mark alone (PNG 1024 px, transparent) |
+| `sen-wordmark-*.svg` | "SEN": the mark is the S. Website header, compact uses |
+| `sen-lockup-*.svg` | Mark + SAIF EL NASR + AUDITING & TAX. Cards, proposals, letterhead |
+| `sen-small-*.svg` | Heavier cut for 16 to 48 px |
+| `sen-icon-tile.svg`, `icon-16/32/48/192/512.png`, `favicon.ico` | Browser tab, PWA and app icons |
+| `sen-icon-square.svg`, `apple-touch-icon.png` | iPhone home screen, Instagram and WhatsApp avatar |
+| `preview.png` | The mark in real applications |
+| `src/` | How it was drawn (Space Grotesk Bold outlines, optical corrections) |
+
+## Rules
+- Colours: Midnight #0D1B2A background, White S, Sand Gold #D9A441 for the bars only, Cyan #00C2FF for the ring only. On white: Midnight S, Steel #3E5A75 ring (cyan fails contrast on white), gold bars.
+- Gold is the one loud element; never make the ring thicker than the bars or recolour it gold in full colour use (gold only in the one-colour foil version).
+- Below 48 px use `sen-small-*` or the icon tile.
+- Clear space: one bar length on every side.
+- Do not use the UAE dirham symbol in the brand (CBUAE guideline).
+- Before approval: five-second test with 5 SME owners ("what does this company do?"). Pass: at least 4 say accounting, audit, tax or finance; fail if 2 or more say crypto or trading.
+
+Status: proposed; not on the website, Instagram or reels until Khaled approves it.
