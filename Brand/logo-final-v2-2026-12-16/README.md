@@ -36,3 +36,14 @@ Supersedes the proposal in `../logo-final-2026-12-16/`. Earlier rounds: `../logo
 - Before approval: five-second test with 5 SME owners ("what does this company do?"). Pass: at least 4 say accounting, audit, tax or finance; fail if 2 or more say crypto or trading.
 
 Status: proposed; not on the website, Instagram or reels until Khaled approves it.
+
+## Second Neuro Marketer review (16 Dec 2026)
+| Lockup | Score | Use |
+|---|---|---|
+| B mark + SAIF EL NASR | 8/10 | Website header, desktop and mobile |
+| D mix (name, divider, AUDITING / & TAX) | 8/10 after fix | Business card, proposals, email signature, slides. Only where "AUDITING" renders at 11 px or more |
+| C mark alone | 9/10 as avatar, 5/10 as header | Instagram, WhatsApp, favicon |
+| A stacked | 6/10 | Cover images, square posts, stamps |
+
+Applied: descriptor and divider changed from cyan to soft grey #B8C4D0 on dark, so the ring stays the only cyan element (brand rule, and 46 Von Restorff: one loud accent).
+Open: Arabic lockup (68 In-Group, 72 Social Cognition) waits for the official Arabic spelling of the name; the public name is SAIF EL NASR, "SEN" stays internal (13 Focusing, 11 Mere-Exposure); "Registered auditor No. 5727" goes next to the logo in the hero, not inside the logo (70 Authority).

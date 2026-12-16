@@ -19,7 +19,7 @@ function mark({ring,fg,bar,sw=0.062,R=0.98,wf=0.38,gf=0.30,clear=0.6}){
   const Pd=Rr+s/2; return {body:o,Pd};
 }
 const SMALL={sw:0.11,R:0.9,wf:0.5,gf:0.36,clear:0.45};
-const TH={dark:{ring:C.cyan,fg:C.white,bar:C.gold,word:C.white,sub:C.cyan},
+const TH={dark:{ring:C.cyan,fg:C.white,bar:C.gold,word:C.white,sub:'#B8C4D0'},
           light:{ring:C.steel,fg:C.mid,bar:C.gold,word:C.mid,sub:C.steel},
           mono:{ring:'#000',fg:'#000',bar:'#000',word:'#000',sub:'#000'},
           monoRev:{ring:'#fff',fg:'#fff',bar:'#fff',word:'#fff',sub:'#fff'}};
@@ -73,6 +73,6 @@ for(const [k,t] of Object.entries(TH)){
   const sSz=nSz*0.5, capS=capH*sSz/SZ, sx=dx+dW+capH*0.2;
   const l1=word('AUDITING',t.sub,sSz*0.12,sSz,sx,cy-capS*0.3), l2w=word('& TAX',t.sub,0,sSz,0,0).w;
   const l2=word('& TAX',t.sub,sSz*0.12,sSz,sx,cy+capS*1.3);
-  const body=`<g transform="translate(${(m.Pd-cx).toFixed(2)},0)">${m.body}</g>`+nm.svg+`<rect x="${dx.toFixed(2)}" y="${(cy-dH/2).toFixed(2)}" width="${dW.toFixed(2)}" height="${dH.toFixed(2)}" fill="${t.ring}"/>`+l1.svg+l2.svg;
+  const body=`<g transform="translate(${(m.Pd-cx).toFixed(2)},0)">${m.body}</g>`+nm.svg+`<rect x="${dx.toFixed(2)}" y="${(cy-dH/2).toFixed(2)}" width="${dW.toFixed(2)}" height="${dH.toFixed(2)}" fill="${t.sub}" opacity="0.6"/>`+l1.svg+l2.svg;
   put(`sen-mix-${k}`,wrap([-capH*0.15,cy-m.Pd-capH*0.15,sx+l1.w+capH*0.3,mk+capH*0.3],body));
 }
