@@ -76,3 +76,13 @@ for(const [k,t] of Object.entries(TH)){
   const body=`<g transform="translate(${(m.Pd-cx).toFixed(2)},0)">${m.body}</g>`+nm.svg+`<rect x="${dx.toFixed(2)}" y="${(cy-dH/2).toFixed(2)}" width="${dW.toFixed(2)}" height="${dH.toFixed(2)}" fill="${t.sub}" opacity="0.6"/>`+l1.svg+l2.svg;
   put(`sen-mix-${k}`,wrap([-capH*0.15,cy-m.Pd-capH*0.15,sx+l1.w+capH*0.3,mk+capH*0.3],body));
 }
+// --- PRIMARY (Khaled's pick, 16 Dec): mark + SAIF EL NASR, AUDITING & TAX under the name, same width
+for(const [k,t] of Object.entries(TH)){
+  const m=mark(t), mk=2*m.Pd;
+  const nSz=SZ*0.56, capN=capH*nSz/SZ, nx=mk+capH*0.24;
+  const nm=word('SAIF EL NASR',t.word,nSz*0.04,nSz,nx,cy-capN*0.08);
+  const sSz=nSz*0.53, capS=capH*sSz/SZ, b0=word('AUDITING & TAX',t.sub,0,sSz,0,0);
+  const tr=(nm.w-b0.w)/13;                       // track the descriptor to the exact width of the name
+  const sub=word('AUDITING & TAX',t.sub,tr,sSz,nx,cy+capN*0.08+capS+capN*0.3);
+  put(`sen-primary-${k}`,wrap([-capH*0.15,cy-m.Pd-capH*0.15,nx+nm.w+capH*0.3,mk+capH*0.3],`<g transform="translate(${(m.Pd-cx).toFixed(2)},0)">${m.body}</g>`+nm.svg+sub.svg));
+}

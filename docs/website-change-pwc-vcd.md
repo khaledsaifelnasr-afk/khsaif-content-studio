@@ -1,6 +1,6 @@
 # Website change: name PwC's Academy on the VAT diploma
 
-Prepared 16 Dec 2026 in the Content Studio session, for the `khsaif Website` folder (website changes are made there, under its own rules). Nothing below has been applied to the website.
+Prepared 16 Dec 2026 in the Content Studio session, for the `khsaif Website` folder (website changes are made there, under its own rules). Approved by Khaled on 16 Dec 2026; to be applied from the `khsaif Website` folder. Nothing below has been applied to the website yet.
 
 **Check first:** copy the issuer's name exactly as printed on the certificate. The text below assumes "PwC's Academy"; change it if the certificate says otherwise.
 

@@ -12,9 +12,13 @@ Supersedes the proposal in `../logo-final-2026-12-16/`. Earlier rounds: `../logo
 - 62 Representativeness: short bars that stop at the letter and an open ring keep it away from crypto coins (full "$" through the letter, filled gold coin) and from a crosshair (single bar).
 - 23 Cognitive Ease and E8: simple symmetric shape, holds at 16 px with the small cut.
 
+## Chosen (Khaled, 16 Dec 2026)
+**Primary lockup: `sen-primary-*`** (mark + SAIF EL NASR, with AUDITING & TAX under the name at the same width). Use it for the website header, business card, proposals and email signature. `sen-mark-*` / icon tile for avatars and favicons. Still to do before launch: the five-second test below.
+
 ## Files
 | File | Use |
 |---|---|
+| `sen-primary-*.svg/.png` | **Chosen primary lockup.** PNG 2400 px wide, transparent |
 | `sen-mark-{dark,light,mono,monoRev}.svg/.png` | The mark alone (PNG 1024 px, transparent) |
 | `sen-wordmark-*.svg` | "SEN": the mark is the S. Website header, compact uses |
 | `sen-lockup-*.svg` | Mark + SAIF EL NASR + AUDITING & TAX. Cards, proposals, letterhead |
@@ -35,7 +39,7 @@ Supersedes the proposal in `../logo-final-2026-12-16/`. Earlier rounds: `../logo
 - Do not use the UAE dirham symbol in the brand (CBUAE guideline).
 - Before approval: five-second test with 5 SME owners ("what does this company do?"). Pass: at least 4 say accounting, audit, tax or finance; fail if 2 or more say crypto or trading.
 
-Status: proposed; not on the website, Instagram or reels until Khaled approves it.
+Status: primary lockup chosen by Khaled on 16 Dec 2026; applying it to the website, Instagram and reels is a separate step (website changes from the `khsaif Website` folder).
 
 ## Second Neuro Marketer review (16 Dec 2026)
 | Lockup | Score | Use |
