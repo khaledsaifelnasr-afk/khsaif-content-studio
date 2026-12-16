@@ -56,7 +56,7 @@ const brandFile = (name) => {
   return name;
 };
 if (props.tick === undefined) props.tick = brandFile('sen-tick-single.wav');
-if (props.watermark === undefined) props.watermark = brandFile('sen-mark-reversed-clear.svg');
+if (props.watermark === undefined) props.watermark = brandFile('sen-mark-v2-watermark.svg');
 // Chrome first: Edge can exit at launch while it is mid-update.
 const browser = [
   'C:/Program Files/Google/Chrome/Application/chrome.exe',
@@ -66,16 +66,18 @@ const browser = [
 ].find((b) => existsSync(b));
 // No local browser at all: Remotion downloads its own headless Chrome.
 
-// Default closing: the three-tick logo clip with the name and website set under it.
+// Default closing: the animated v2 logo (ring, S, gold bars), then the name, tagline and website.
 if (props.outro === undefined) {
-  brandFile('sen-intro-reels-1080x1920-sound-ledger.mp4');
+  ['sen-v2-ring.svg', 'sen-v2-s.svg', 'sen-v2-bars-top.svg', 'sen-v2-bars-bottom.svg'].forEach(brandFile);
+  brandFile('sen-closing-sound.mp3');
   const closingProps = path.join(reelDir, '.closing.json');
   writeFileSync(
     closingProps,
     JSON.stringify({
-      clip: 'sen-intro-reels-1080x1920-sound-ledger.mp4',
-      name: props.closingName ?? 'Khaled Saif',
+      name: props.closingName ?? 'SAIF EL NASR',
+      tagline: props.closingTagline ?? 'AUDITING & TAX',
       site: props.closingSite ?? 'khsaif.com',
+      sound: 'sen-closing-sound.mp3',
     }),
   );
   execFileSync(

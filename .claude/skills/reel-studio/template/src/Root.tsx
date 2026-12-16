@@ -28,7 +28,7 @@ export const Root = () => (
       height={HEIGHT}
       fps={FPS}
       durationInFrames={4 * FPS}
-      defaultProps={{clip: 'outro.mp4', name: 'Khaled Saif', site: 'khsaif.com'}}
+      defaultProps={{name: 'SAIF EL NASR', site: 'khsaif.com', sound: 'sen-closing-sound.mp3'}}
     />
   </>
 );
