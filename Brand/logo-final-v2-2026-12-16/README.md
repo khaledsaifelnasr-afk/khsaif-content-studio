@@ -20,6 +20,7 @@ Supersedes the proposal in `../logo-final-2026-12-16/`. Earlier rounds: `../logo
 | `sen-lockup-*.svg` | Mark + SAIF EL NASR + AUDITING & TAX. Cards, proposals, letterhead |
 | `sen-stacked-*.svg` | Without EN: mark above SAIF EL NASR and AUDITING & TAX. Profile banners, cover slides, stamps |
 | `sen-name-*.svg` | Without EN: mark + SAIF EL NASR only. Website header |
+| `sen-mix-*.svg` | Mix: mark + SAIF EL NASR, divider, AUDITING / & TAX in two lines. Cards, proposals, email signature, desktop header on wide screens |
 | `sen-small-*.svg` | Heavier cut for 16 to 48 px |
 | `sen-icon-tile.svg`, `icon-16/32/48/192/512.png`, `favicon.ico` | Browser tab, PWA and app icons |
 | `sen-icon-square.svg`, `apple-touch-icon.png` | iPhone home screen, Instagram and WhatsApp avatar |

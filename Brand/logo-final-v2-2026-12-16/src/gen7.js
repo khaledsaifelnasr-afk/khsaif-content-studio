@@ -64,3 +64,15 @@ for(const [k,t] of Object.entries(TH)){
   const n2Sz=SZ*0.55, a2=word('SAIF EL NASR',t.word,n2Sz*0.05,n2Sz,mk+capH*0.22,cy+capH*n2Sz/SZ/2);
   put(`sen-name-${k}`,wrap([-capH*0.15,cy-m.Pd-capH*0.15,mk+capH*0.22+a2.w+capH*0.3,mk+capH*0.3],`<g transform="translate(${(m.Pd-cx).toFixed(2)},0)">${m.body}</g>`+a2.svg));
 }
+// --- D mix: mark + SAIF EL NASR | divider | AUDITING / & TAX (two short readable lines)
+for(const [k,t] of Object.entries(TH)){
+  const m=mark(t), mk=2*m.Pd;
+  const nSz=SZ*0.55, capN=capH*nSz/SZ, nx=mk+capH*0.22, base=cy+capN/2;
+  const nm=word('SAIF EL NASR',t.word,nSz*0.05,nSz,nx,base);
+  const dx=nx+nm.w+capH*0.2, dW=capH*0.02, dH=capN*1.7;
+  const sSz=nSz*0.5, capS=capH*sSz/SZ, sx=dx+dW+capH*0.2;
+  const l1=word('AUDITING',t.sub,sSz*0.12,sSz,sx,cy-capS*0.3), l2w=word('& TAX',t.sub,0,sSz,0,0).w;
+  const l2=word('& TAX',t.sub,sSz*0.12,sSz,sx,cy+capS*1.3);
+  const body=`<g transform="translate(${(m.Pd-cx).toFixed(2)},0)">${m.body}</g>`+nm.svg+`<rect x="${dx.toFixed(2)}" y="${(cy-dH/2).toFixed(2)}" width="${dW.toFixed(2)}" height="${dH.toFixed(2)}" fill="${t.ring}"/>`+l1.svg+l2.svg;
+  put(`sen-mix-${k}`,wrap([-capH*0.15,cy-m.Pd-capH*0.15,sx+l1.w+capH*0.3,mk+capH*0.3],body));
+}
