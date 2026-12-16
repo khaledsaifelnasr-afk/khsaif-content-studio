@@ -51,3 +51,16 @@ for(const [k,t] of Object.entries(TH)){
   put('sen-icon-tile',wrap([x,y,side,side],`<rect x="${x}" y="${y}" width="${side}" height="${side}" rx="${side*0.22}" fill="${C.mid}"/>`+ms.body,512,512));
   put('sen-icon-square',wrap([x,y,side,side],`<rect x="${x}" y="${y}" width="${side}" height="${side}" fill="${C.mid}"/>`+ms.body,512,512)); }
 console.log('ok');
+// --- variants without "EN": stacked lockup and name-only horizontal
+for(const [k,t] of Object.entries(TH)){
+  const m=mark(t), mk=2*m.Pd;
+  const nameSz=SZ*0.42, a=word('SAIF EL NASR',t.word,nameSz*0.05,nameSz,0,0);
+  const subSz=nameSz*0.6, b0=word('AUDITING & TAX',t.sub,0,subSz,0,0), tr=(a.w-b0.w)/13;
+  const capN=capH*nameSz/SZ, W=Math.max(a.w,mk)+capH*0.4, x0=-W/2;
+  const ny=m.Pd+capH*0.25+capN, sy=ny+capN*0.95;
+  const name=word('SAIF EL NASR',t.word,nameSz*0.05,nameSz,-a.w/2,ny), sub=word('AUDITING & TAX',t.sub,tr,subSz,-a.w/2,sy);
+  const body=`<g transform="translate(${(-cx).toFixed(2)},${(-cy).toFixed(2)})">${m.body}</g>`+name.svg+sub.svg;
+  put(`sen-stacked-${k}`,wrap([x0,-m.Pd-capH*0.2,W,sy+capH*0.3+m.Pd],body));
+  const n2Sz=SZ*0.55, a2=word('SAIF EL NASR',t.word,n2Sz*0.05,n2Sz,mk+capH*0.22,cy+capH*n2Sz/SZ/2);
+  put(`sen-name-${k}`,wrap([-capH*0.15,cy-m.Pd-capH*0.15,mk+capH*0.22+a2.w+capH*0.3,mk+capH*0.3],`<g transform="translate(${(m.Pd-cx).toFixed(2)},0)">${m.body}</g>`+a2.svg));
+}
