@@ -88,3 +88,45 @@ Khaled will not appear on camera for now and asked whether a realistic AI presen
 ### Status
 
 Dropped on 18 Nov 2026: no AI presenter, no portrait or lip-sync test. Kept here only as reference.
+
+## 5. Logo and lettermark design (studied 16 Dec 2026)
+
+Khaled asked for a website logo (SEN, with an S carrying currency bars like ₿) and asked that the lessons be studied properly first. Sources read in full:
+
+| # | Source | What it is |
+|---|---|---|
+| L1 | Sagi Haviv, "Designing Brand Symbols: The Principles & Process of Making Logos that Last" (Skillshare, 10 lessons, full transcript) | Partner at Chermayeff & Geismar & Haviv (Chase, NBC, National Geographic, Mobil, US Open) |
+| L2 | Paul Rand, "Logos, Flags, and Escutcheons" (AIGA, 1991) | Designer of IBM, UPS, ABC, Westinghouse |
+| L3 | Michael Bierut (Pentagram): It's Nice That feature (2015), KCRW interview (2016), Logo Design Love interviews | Pentagram partner |
+| L4 | Jonathan Hoefler, "Tools for Teaching", ten optical lessons (typography.com) | Type designer, Hoefler&Co |
+| L5 | Workhorse Type Foundry "Optical Weighting"; whatstype.com "Optical Relationships"; Logogram "How to Make a Monogram Logo" (2026) | Type and monogram craft |
+| L6 | Central Bank of the UAE, Dirham Currency Symbol Guidelines; Unicode 18 core spec ch. 22 | Currency-symbol rules |
+
+### What a logo is (L1, L2, L3)
+- A logo identifies; it does not explain, sell or describe. "A logo is not a sentence, it's the period at the end of the sentence" (Haviv). Its meaning is poured in over years by the quality of the business (Rand; Bierut's "empty vessel").
+- Judge every option on three things (Haviv): **appropriate** (feels right for this client; found through talking to the client), **distinctive and memorable** (after seeing it once or twice you can describe it or doodle it), **simple** (works tiny, in pixels, on a card). Simple and distinctive pull against each other; the work is finding the point where it is as simple as possible without going generic.
+- Rand's checklist: distinctiveness, visibility, usability, memorability, universality, durability, timelessness; the only mandatory things are that it is attractive, reproducible in one colour and in exceedingly small sizes.
+- A symbol needs a reason, because people must learn it on top of the name (Haviv). Good reasons: a long name, sub-brands to tie together, places where the name cannot fit (app icon, favicon, avatar).
+- Do no harm to existing equity: test whether the current mark is recognised before replacing it; refine rather than change for its own sake (Haviv's US Open research; Rand on UPS and ABC). A mark only says one thing: ask the client for the one idea or feeling it must carry.
+
+### Process (L1)
+- Research and define the problem first; sketch only when there is an idea. Sketch by hand, because the computer pulls you towards the expected. Every direction is refined by **removing**, not adding, until it is simpler and sharper. Judge the tiny versions first.
+- Draw on the computer only at the end, tracing the chosen sketch; then decide colour.
+- Typography for the name is chosen for the same personality as the symbol, and should look "as if those letters were meant to be together".
+- Present 3 to 6 options, each in the same set of real applications (the most visible place first, social, far away, embroidery or foil, one colour, white out of a bar, app icon). Have a favourite and be ready to say why, without tipping the scale.
+
+### Craft (L4, L5)
+- A monogram is drawn, not typed: a font is only the starting proportion.
+- Round letters overshoot the cap height and baseline; balance needs the top half smaller than the bottom (S, E, B); horizontal strokes look heavier than vertical ones, so draw horizontals about 10% thinner (9:10); junctions thicken, so open them; counters close up when small, so open them wider than the font.
+- Tests before committing: 16 px favicon, single colour (anything relying on two colours touching must survive as a gap or shape), reversed on dark (fine strokes look thinner), squint test (the silhouette is what people remember), engraving or embroidery, and the "accidental third shape" (show it to three people and ask what they see first).
+
+### Currency symbols (L6)
+- The CBUAE guideline states that the dirham symbol "should not be used as a logo or branding element". Dollar-style bars on our own S are a generic currency stroke and are allowed, but the dirham's D-with-two-bars must not appear in the brand.
+- Currency signs are overstruck letters with one or two bars and many glyph variants ($ with one or two bars); ₿ adds two bars above and below a B.
+
+### Self-critique of round 1 (concepts A–D, 16 Dec 2026)
+- **Typed, not drawn:** the S, E and N are raw Space Grotesk glyphs, and the bars are centred on the S's bounding box, not on its optical spine; the bars' weight was set by eye, not from the stem weight.
+- **Two ideas in one mark:** SEN's existing idea is the clock ("Audit and tax, done on time"); currency bars add a second idea (money). Concept C stacks both, which breaks "one idea".
+- **Equity:** the v2 SEN mark is already live on the Instagram profile, reel closings and the website. Replacing it needs a reason; refining it keeps the equity.
+- **Accidental shape:** "SEN" with bars reads as "$EN". That is the point, but it should be shown to three people before choosing, since it can read as crypto or money-trading rather than audit.
+- **Presentation:** round 1 showed marks on flat backgrounds only, without real applications.
