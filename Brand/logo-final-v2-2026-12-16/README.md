@@ -20,7 +20,6 @@ Supersedes the proposal in `../logo-final-2026-12-16/`. Earlier rounds: `../logo
 | `sen-lockup-*.svg` | Mark + SAIF EL NASR + AUDITING & TAX. Cards, proposals, letterhead |
 | `sen-stacked-*.svg` | Without EN: mark above SAIF EL NASR and AUDITING & TAX. Profile banners, cover slides, stamps |
 | `sen-name-*.svg` | Without EN: mark + SAIF EL NASR only. Website header |
-| `sen-bilingual-*.svg` | Bilingual: mark + SAIF EL NASR over سيف النصر. Website header, business card, proposals for GCC clients |
 | `sen-mix-*.svg` | Mix: mark + SAIF EL NASR, divider, AUDITING / & TAX in two lines. Cards, proposals, email signature, desktop header on wide screens |
 | `sen-small-*.svg` | Heavier cut for 16 to 48 px |
 | `sen-icon-tile.svg`, `icon-16/32/48/192/512.png`, `favicon.ico` | Browser tab, PWA and app icons |
@@ -47,4 +46,4 @@ Status: proposed; not on the website, Instagram or reels until Khaled approves i
 | A stacked | 6/10 | Cover images, square posts, stamps |
 
 Applied: descriptor and divider changed from cyan to soft grey #B8C4D0 on dark, so the ring stays the only cyan element (brand rule, and 46 Von Restorff: one loud accent).
-Done: bilingual lockup `sen-bilingual-*.svg` with the official Arabic name سيف النصر (IBM Plex Sans Arabic Bold, not letter-spaced, right edge aligned with SAIF EL NASR). Open: the public name is SAIF EL NASR, "SEN" stays internal (13 Focusing, 11 Mere-Exposure); "Registered auditor No. 5727" goes next to the logo in the hero, not inside the logo (70 Authority).
+Decision: no Arabic name in the logo (Khaled, 16 Dec 2026); no bilingual lockup. Open: the public name is SAIF EL NASR, "SEN" stays internal (13 Focusing, 11 Mere-Exposure); "Registered auditor No. 5727" goes next to the logo in the hero, not inside the logo (70 Authority).

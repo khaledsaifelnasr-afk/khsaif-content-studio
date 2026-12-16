@@ -76,18 +76,3 @@ for(const [k,t] of Object.entries(TH)){
   const body=`<g transform="translate(${(m.Pd-cx).toFixed(2)},0)">${m.body}</g>`+nm.svg+`<rect x="${dx.toFixed(2)}" y="${(cy-dH/2).toFixed(2)}" width="${dW.toFixed(2)}" height="${dH.toFixed(2)}" fill="${t.sub}" opacity="0.6"/>`+l1.svg+l2.svg;
   put(`sen-mix-${k}`,wrap([-capH*0.15,cy-m.Pd-capH*0.15,sx+l1.w+capH*0.3,mk+capH*0.3],body));
 }
-// --- bilingual: SAIF EL NASR + سيف النصر (IBM Plex Sans Arabic Bold, never letter-spaced)
-const arFont=opentype.loadSync(process.argv[5]);
-const ar=(text,fill,sz,x,y)=>{const p=arFont.getPath(text,x,y,sz,{features:{liga:true,rlig:true}});return {svg:`<path d="${p.toPathData(2)}" fill="${fill}"/>`,bb:p.getBoundingBox()};};
-for(const [k,t] of Object.entries(TH)){
-  const m=mark(t), mk=2*m.Pd;
-  // horizontal: mark | SAIF EL NASR over سيف النصر, both left-aligned to one edge, same visual width
-  const nSz=SZ*0.5, capN=capH*nSz/SZ, nx=mk+capH*0.22;
-  const en=word('SAIF EL NASR',t.word,nSz*0.05,nSz,nx,cy-capN*0.12);
-  const probe=ar('سيف النصر',t.word,100,0,0), aw=probe.bb.x2-probe.bb.x1;
-  const aSz=100*en.w*0.62/aw; const a0=ar('سيف النصر',t.word,aSz,0,0);
-  const ax=nx+en.w-(a0.bb.x2); // right edge of Arabic = right edge of English
-  const ay=cy+capN*0.22 - a0.bb.y1; const aa=ar('سيف النصر',t.word,aSz,ax,ay);
-  const H=Math.max(mk,(aa.bb.y2)-(cy-capN*1.2))+capH*0.3;
-  put(`sen-bilingual-${k}`,wrap([-capH*0.15,cy-m.Pd-capH*0.15,nx+en.w+capH*0.3,Math.max(mk+capH*0.3,aa.bb.y2-(cy-m.Pd)+capH*0.3)],`<g transform="translate(${(m.Pd-cx).toFixed(2)},0)">${m.body}</g>`+en.svg+aa.svg));
-}
