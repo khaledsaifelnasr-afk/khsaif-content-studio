@@ -1,11 +1,12 @@
 L='../../Brand/logo-final-v2-2026-12-16'
-import os
+import os,sys
+VIDEO=len(sys.argv)>1
 logo=open(f'{L}/sen-primary-dark.svg').read().replace('<svg ','<svg style="height:64px;width:auto;display:block" ')
 mark=open(f'{L}/sen-mark-dark.svg').read().replace(' width="512" height="512"','').replace('<svg ','<svg style="height:220px;width:auto;display:block" ')
 N=6
 def frame(i,body,cta=False):
     dots=''.join(f'<span class="d{" on" if k==i else ""}"></span>' for k in range(1,N+1))
-    nxt='' if cta else '<div class="swipe">Swipe &rarr;</div>'
+    nxt='' if (cta or VIDEO) else '<div class="swipe">Swipe &rarr;</div>'
     return f'<section class="s" id="s{i}"><div class="top">{logo}<div class="num">{i}/{N}</div></div><div class="body">{body}</div><div class="foot"><div class="dots">{dots}</div>{nxt}</div></section>'
 S=[]
 S.append(frame(1,'''<div class="kick">UAE Corporate Tax</div><div class="huge"><span class="cur">AED</span>10,000</div>
@@ -45,4 +46,4 @@ body{margin:0;background:#222}.s{width:1080px;height:1350px;background:radial-gr
 .foot{display:flex;justify-content:space-between;align-items:center}.dots{display:flex;gap:12px}.d{width:14px;height:14px;border-radius:7px;background:#3E5A75}.d.on{width:44px;background:#fff}
 .swipe{font:500 30px 'Space Grotesk';color:#C9D4DE}
 .center{display:flex;flex-direction:column;align-items:center;gap:34px}.wa{background:#25D366;color:#fff;font:700 40px 'Space Grotesk';border-radius:60px;padding:26px 54px}.cred{font:500 30px 'IBM Plex Sans';color:#8FA3B8}'''
-open('carousel.html','w').write(f'<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body>{"".join(S)}</body></html>')
+open('carousel-video.html' if VIDEO else 'carousel.html','w').write(f'<!doctype html><html><head><meta charset="utf-8"><style>{css}</style></head><body>{"".join(S)}</body></html>')
